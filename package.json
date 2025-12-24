@@ -11,22 +11,21 @@
     "cdk": "cdk"
   },
   "devDependencies": {
-    "@types/jest": "^29.5.11",
-    "@types/node": "^20.11.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.10.4",
     "@types/source-map-support": "^0.5.10",
-    "aws-cdk": "2.121.0",
-    "jest": "^29.7.0",
-    "ts-jest": "^29.1.1",
+    "aws-cdk": "2.1100.1",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6",
     "ts-node": "^10.9.2",
-    "typescript": "~5.3.3"
+    "typescript": "~5.9.3"
   },
   "dependencies": {
-    "@aws-cdk/aws-apprunner-alpha": "2.121.0-alpha.0",
-    "@cdklabs/cdk-ecs-codedeploy": "^0.0.235",
-    "aws-cdk-lib": "2.121.0",
-    "cdk-ecr-deployment": "^3.0.9",
-    "constructs": "^10.3.0",
-    "dotenv": "^16.3.1",
+    "@cdklabs/cdk-ecs-codedeploy": "^0.0.421",
+    "aws-cdk-lib": "2.233.0",
+    "cdk-ecr-deployment": "^4.0.5",
+    "constructs": "^10.4.4",
+    "dotenv": "^17.2.3",
     "source-map-support": "^0.5.21"
   }
 }
